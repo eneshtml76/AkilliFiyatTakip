@@ -1,0 +1,11 @@
+@AkilliFiyatTakip_HostAddress = http://localhost:5250
+
+GET {{AkilliFiyatTakip_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{AkilliFiyatTakip_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
