@@ -47,3 +47,21 @@ An automated backend service and RESTful Web API built with C# and .NET that per
   "url": "[https://example.com](https://example.com)",
   "lastPrice": 15000
 }
+Getting Started
+Prerequisites
+.NET SDK installed on your machine.
+
+Installation & Run
+Clone the repository:
+
+Bash
+git clone [https://github.com/eneshtml76/AkilliFiyatTakip.git](https://github.com/eneshtml76/AkilliFiyatTakip.git)
+cd AkilliFiyatTakip
+Apply database migrations:
+
+Bash
+dotnet ef database update
+Run the application:
+
+Bash
+dotnet run
